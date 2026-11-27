@@ -31,15 +31,15 @@ const channels = [
   {
     t: "Telegram Bot",
     d: "Chat-first storefront with wallet, orders and instant support.",
-    cta: "Open bot",
-    href: "https://t.me/smm24x7_admin",
-    tag: "@smm24x7_bot",
+    cta: "Open demo bot",
+    href: "https://t.me/ottcoupon_bot",
+    tag: "@ottcoupon_bot",
   },
   {
     t: "Mini App",
     d: "Full mobile store rendered natively inside Telegram.",
     cta: "Launch mini app",
-    href: "https://t.me/smm24x7_admin",
+    href: "https://t.me/ottcoupon_bot",
     tag: "Telegram · WebApp",
   },
   {
@@ -91,10 +91,12 @@ function Demo() {
                 </p>
                 <div className="mt-8 flex flex-wrap gap-3">
                   <a
-                    href="https://t.me/smm24x7_admin"
+                    href="https://t.me/ottcoupon_bot"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full bg-ember px-6 py-3 text-sm font-semibold text-ember-foreground shadow-3d hover:brightness-110 transition"
                   >
-                    Open Telegram Bot <span>↗</span>
+                    Open demo bot <span>↗</span>
                   </a>
                   <a
                     href="https://panel.ott24x7.com"
@@ -289,14 +291,14 @@ function Demo() {
               <div aria-hidden className="absolute inset-0 -z-10 bg-mesh opacity-70" />
               <div aria-hidden className="absolute -top-24 left-1/2 -z-10 h-80 w-80 -translate-x-1/2 rounded-full bg-ember opacity-30 blur-3xl" />
               <h2 className="font-display text-3xl sm:text-5xl font-bold">Ready to run your own?</h2>
-              <p className="mt-4 text-muted-foreground max-w-xl mx-auto">Launch a fully-automated Telegram + web store on the same stack — in a weekend, not a quarter.</p>
+              <p className="mt-4 text-muted-foreground max-w-xl mx-auto">Get the full source code of this store, with your own brand, for a one-time ₹4,999.</p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
-                <Link to="/" className="inline-flex items-center gap-2 rounded-full bg-ember px-6 py-3 text-sm font-semibold text-ember-foreground shadow-3d hover:brightness-110 transition">
-                  Explore the platform →
-                </Link>
-                <a href="https://t.me/smm24x7_admin" className="inline-flex items-center gap-2 rounded-full glass px-6 py-3 text-sm font-medium hover:border-primary/40 transition">
-                  Talk on Telegram ↗
+                <a href="https://ott24x7.com/plans/telegram-store-bot-source-code" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-ember px-6 py-3 text-sm font-semibold text-ember-foreground shadow-3d hover:brightness-110 transition">
+                  Buy source code · ₹4,999 ↗
                 </a>
+                <Link to="/" hash="pricing" className="inline-flex items-center gap-2 rounded-full glass px-6 py-3 text-sm font-medium hover:border-primary/40 transition">
+                  Compare plans →
+                </Link>
               </div>
             </div>
           </Reveal>

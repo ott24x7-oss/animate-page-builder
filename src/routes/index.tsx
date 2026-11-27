@@ -16,16 +16,20 @@ import adminBlog from "@/assets/admin-blog.png.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Store24x7 — Sell digital products, automatically" },
-      { name: "description", content: "Launch your branded Telegram Bot, Mini App and website in days. Accept UPI + USDT, auto-deliver keys, manage every order from one dashboard." },
-      { property: "og:title", content: "Store24x7 — Sell digital products, automatically" },
-      { property: "og:description", content: "Launch your branded Telegram Bot, Mini App and website in days. Accept UPI + USDT, auto-deliver keys, manage every order from one dashboard." },
+      { title: "AutoStore24 — Telegram Store Bot + Website, full source code" },
+      { name: "description", content: "Buy the white-label Telegram Store Bot, Mini App and website with full source code. UPI + USDT auto-verify, instant delivery, admin panel. One-time ₹4,999." },
+      { property: "og:title", content: "AutoStore24 — Telegram Store Bot + Website, full source code" },
+      { property: "og:description", content: "Buy the white-label Telegram Store Bot, Mini App and website with full source code. UPI + USDT auto-verify, instant delivery, admin panel. One-time ₹4,999." },
     ],
   }),
   component: Landing,
 });
 
 const WA_LINK = "https://wa.me/919911645410?text=Hi%2C%20I%20want%20my%20own%20Telegram%20digital%20product%20store.";
+const BUY_CODE = "https://ott24x7.com/plans/telegram-store-bot-source-code";
+const BUY_SETUP = "https://ott24x7.com/plans/telegram-store-bot-source-code-setup";
+const DEMO_BOT = "https://t.me/ottcoupon_bot";
+const EXT = { target: "_blank", rel: "noopener noreferrer" } as const;
 
 function Landing() {
   return (
@@ -110,18 +114,20 @@ function Hero() {
               className="mt-8 flex flex-wrap items-center gap-3"
             >
               <a
-                href={WA_LINK}
+                href={BUY_CODE}
+                {...EXT}
                 className="group relative inline-flex items-center gap-2 rounded-full bg-ember px-6 py-3.5 text-sm font-semibold text-primary-foreground shadow-ember transition-transform hover:scale-105 active:scale-100"
               >
-                Start your store
+                Buy source code · ₹4,999
                 <span className="transition-transform group-hover:translate-x-1">→</span>
                 <span className="absolute inset-0 rounded-full bg-ember opacity-40 blur-lg -z-10 group-hover:opacity-70 transition-opacity" />
               </a>
               <a
-                href="#how"
+                href={DEMO_BOT}
+                {...EXT}
                 className="inline-flex items-center gap-2 rounded-full glass px-6 py-3.5 text-sm font-semibold hover:bg-white/[0.08] transition-colors"
               >
-                See live demo <span>↗</span>
+                Try the demo bot <span>↗</span>
               </a>
             </motion.div>
 
@@ -131,7 +137,7 @@ function Hero() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground"
             >
-              {["No coding", "Mobile friendly", "Setup support"].map((f) => (
+              {["Full source code", "Lifetime use", "Docker / Railway ready"].map((f) => (
                 <li key={f} className="inline-flex items-center gap-1.5">
                   <span className="text-ember">✓</span> {f}
                 </li>
@@ -150,8 +156,8 @@ function Hero() {
             <div className="grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-white/5">
               {[
                 { k: "3-in-1", v: "Bot · Mini App · Website" },
-                { k: "₹1,499", v: "Rental per month" },
-                { k: "₹19,999", v: "One-time installation" },
+                { k: "₹4,999", v: "Source code, one time" },
+                { k: "₹9,999", v: "Code + setup for you" },
                 { k: "24 × 7", v: "Automated selling" },
               ].map((s) => (
                 <div key={s.k} className="px-6 py-5">
@@ -392,32 +398,34 @@ function Dashboard() {
 function Pricing() {
   const plans = [
     {
-      badge: "Hosting included",
-      name: "Rental plan",
-      price: "₹1,499",
-      per: "/ month",
-      desc: "Best for a quick, low-cost launch.",
-      provide: ["Domain", "Bot Token", "Branding"],
-      features: ["Website + Bot + Mini App", "Admin dashboard", "Managed hosting", "Core maintenance"],
-      cta: "Choose rental",
+      badge: "Full source code",
+      name: "Source Code",
+      price: "₹4,999",
+      per: "one time",
+      desc: "The complete code with a setup guide. You deploy it yourself.",
+      provide: ["Domain", "Railway / VPS", "Bot Token"],
+      features: ["Telegram Bot + Mini App + website", "Web and in-bot admin panel", "Setup guide and videos (English + Hindi)", "Docker / Railway ready, lifetime use"],
+      cta: "Buy source code",
+      href: BUY_CODE,
       accent: false,
     },
     {
-      badge: "Installed on your Railway",
-      name: "One-time installation",
-      price: "₹19,999",
+      badge: "Most bought",
+      name: "Code + Done-for-you Setup",
+      price: "₹9,999",
       per: "one time",
-      desc: "Your infrastructure with one year of support.",
+      desc: "Everything in Source Code, installed and branded for you.",
       provide: ["Domain", "Railway", "Bot Token"],
-      features: ["Complete installation", "Branding and payment setup", "One-year support", "Updates and bug fixes for one year"],
-      cta: "Choose installation",
+      features: ["Full source code included", "We install it on your Railway", "Branding and payment setup", "Store handed over ready to sell"],
+      cta: "Buy code + setup",
+      href: BUY_SETUP,
       accent: true,
     },
   ];
   return (
     <section id="pricing" className="relative py-16 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <SectionHeader eyebrow="Clear pricing" title={<>Choose the plan that fits your <span className="text-ember">business</span></>} sub="Both plans include a website, Telegram Bot and Mini App." />
+        <SectionHeader eyebrow="Clear pricing" title={<>Choose the plan that fits your <span className="text-ember">business</span></>} sub="One-time payment on ott24x7.com. Both plans include the Telegram Bot, Mini App and website." />
 
         <div className="mt-14 grid gap-6 lg:grid-cols-2">
           {plans.map((p, i) => (
@@ -463,7 +471,8 @@ function Pricing() {
                   </ul>
 
                   <a
-                    href={WA_LINK}
+                    href={p.href}
+                    {...EXT}
                     className={`mt-10 inline-flex items-center justify-center gap-2 w-full rounded-full px-6 py-4 text-sm font-semibold transition-all hover:scale-[1.02] ${
                       p.accent
                         ? "bg-primary-foreground text-ember"
@@ -477,6 +486,9 @@ function Pricing() {
             </Reveal>
           ))}
         </div>
+        <p className="mt-8 text-center text-sm text-muted-foreground">
+          Secure checkout on ott24x7.com · UPI · USDT · PayPal. After payment you get a one-time download code for the source.
+        </p>
       </div>
     </section>
   );
@@ -484,12 +496,13 @@ function Pricing() {
 
 function FAQ() {
   const faqs = [
-    { q: "What is included?", a: "A branded Telegram Bot, Mini App, website and admin dashboard connected to the same database." },
-    { q: "What do I need for the rental plan?", a: "A domain, your Telegram Bot Token and your branding assets. We host and maintain everything else." },
-    { q: "What do I need for one-time installation?", a: "A domain, a Railway account and your Telegram Bot Token. We install and configure the full stack on your infrastructure." },
-    { q: "Can customers buy without Telegram?", a: "Yes. The website supports guest checkout and delivers digital products by branded email." },
-    { q: "Which payments are supported?", a: "UPI (INR) and USDT / Binance. Payment verification uses Gmail API or IMAP." },
-    { q: "How long does setup take?", a: "Most stores are live within 2–5 working days once branding and payment details are ready." },
+    { q: "What do I get?", a: "The full source code of the white-label Telegram Store Bot (Python, aiogram 3), the Mini App, the website storefront and the web admin panel, plus a setup guide and videos." },
+    { q: "How is the code delivered?", a: "After payment on ott24x7.com you receive a one-time download code. Enter it at ott24x7.com/telegram-store-code/download to download the source." },
+    { q: "What do I need to run it?", a: "A domain, a Railway account (or any Docker server) and your Telegram Bot Token. It works with SQLite or Postgres." },
+    { q: "Can I put my own brand on it?", a: "Yes. Change the name, logo, products, prices and payment details from the admin panel. There is no trace of ours." },
+    { q: "Can customers buy without Telegram?", a: "Yes. The website supports email sign-in and guest checkout, and delivers codes on screen and by email." },
+    { q: "Which payments are supported?", a: "UPI with automatic verification, plus Binance Pay and USDT on TRC20 and BEP20, checked on the blockchain." },
+    { q: "What does Done-for-you Setup add?", a: "We install the store on your Railway, set up your branding and payment details, and hand it over ready to sell." },
   ];
   const [open, setOpen] = useState<number | null>(0);
 
@@ -539,17 +552,20 @@ function CTA() {
             <div className="relative">
               <div className="font-mono text-xs uppercase tracking-[0.2em] opacity-70">Ready to launch?</div>
               <h2 className="mt-4 font-display text-4xl sm:text-6xl font-bold tracking-tight max-w-2xl">
-                Build your automated digital store.
+                Get the full source code today.
               </h2>
               <p className="mt-4 max-w-xl text-black/70">
-                Contact us on WhatsApp or Telegram to choose the right plan.
+                One-time ₹4,999 for the code, or ₹9,999 with setup done for you. Try the demo bot first.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <a href={WA_LINK} className="inline-flex items-center gap-2 rounded-full bg-primary-foreground px-6 py-3.5 text-sm font-semibold text-ember hover:scale-105 transition-transform">
-                  WhatsApp us <span>↗</span>
+                <a href={BUY_CODE} {...EXT} className="inline-flex items-center gap-2 rounded-full bg-primary-foreground px-6 py-3.5 text-sm font-semibold text-ember hover:scale-105 transition-transform">
+                  Buy source code <span>↗</span>
                 </a>
-                <a href="https://t.me/smm24x7_admin" className="inline-flex items-center gap-2 rounded-full bg-black/20 backdrop-blur px-6 py-3.5 text-sm font-semibold hover:bg-black/30 transition-colors">
-                  Telegram chat <span>↗</span>
+                <a href={DEMO_BOT} {...EXT} className="inline-flex items-center gap-2 rounded-full bg-black/20 backdrop-blur px-6 py-3.5 text-sm font-semibold hover:bg-black/30 transition-colors">
+                  Try the demo bot <span>↗</span>
+                </a>
+                <a href={WA_LINK} {...EXT} className="inline-flex items-center gap-2 rounded-full bg-black/20 backdrop-blur px-6 py-3.5 text-sm font-semibold hover:bg-black/30 transition-colors">
+                  Questions? WhatsApp <span>↗</span>
                 </a>
               </div>
             </div>
@@ -570,7 +586,7 @@ function Footer() {
             <div className="font-display font-semibold text-lg">Auto<span className="text-ember">Store24</span></div>
           </div>
           <p className="mt-4 max-w-sm text-muted-foreground">
-            Telegram commerce automation. Bot · Mini App · Website — connected to one dashboard.
+            White-label Telegram Store Bot, Mini App and website with full source code. Sold on ott24x7.com.
           </p>
         </div>
         <div>
@@ -579,6 +595,8 @@ function Footer() {
             <li><a href="#how" className="hover:text-foreground">How it works</a></li>
             <li><a href="#features" className="hover:text-foreground">Features</a></li>
             <li><a href="#pricing" className="hover:text-foreground">Pricing</a></li>
+            <li><a href={BUY_CODE} {...EXT} className="hover:text-foreground">Buy source code</a></li>
+            <li><a href={DEMO_BOT} {...EXT} className="hover:text-foreground">Demo bot</a></li>
           </ul>
         </div>
         <div>

@@ -65,10 +65,12 @@ export function Nav() {
               <button className="px-2.5 py-1 text-muted-foreground">हिं</button>
             </div>
             <a
-              href="#pricing"
-              className="glass rounded-full px-4 py-2 text-sm font-medium hover:bg-white/[0.08] transition-colors"
+              href="https://ott24x7.com/plans/telegram-store-bot-source-code"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="whitespace-nowrap rounded-full bg-ember px-4 py-2 text-sm font-semibold text-primary-foreground shadow-ember hover:scale-105 transition-transform"
             >
-              See demo ↗
+              Buy code ↗
             </a>
           </div>
         </div>
