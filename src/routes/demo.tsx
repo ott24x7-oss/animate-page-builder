@@ -14,10 +14,10 @@ import botAdmin from "@/assets/bot-admin.png.asset.json";
 export const Route = createFileRoute("/demo")({
   head: () => ({
     meta: [
-      { title: "Live Demo — AutoStore24" },
-      { name: "description", content: "Explore the AutoStore24 Telegram Bot, Mini App, storefront and admin panel — a working 24×7 automated store." },
-      { property: "og:title", content: "Live Demo — AutoStore24" },
-      { property: "og:description", content: "A working store powered by the AutoStore24 platform." },
+      { title: "Live Demo — OTT24x7" },
+      { name: "description", content: "Explore the OTT24x7 Telegram Bot, Mini App, storefront and admin panel — a working 24×7 automated store." },
+      { property: "og:title", content: "Live Demo — OTT24x7" },
+      { property: "og:description", content: "A working store powered by the OTT24x7 platform." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:image", content: website.url },
@@ -87,7 +87,7 @@ function Demo() {
                   one dashboard.
                 </h1>
                 <p className="mt-6 max-w-xl text-base sm:text-lg text-muted-foreground">
-                  Explore the same platform powering AutoStore24 — Telegram Bot, Mini App, public website and admin panel — all wired to one automated catalog.
+                  Explore the same platform powering OTT24x7 — Telegram Bot, Mini App, public website and admin panel — all wired to one automated catalog.
                 </p>
                 <div className="mt-8 flex flex-wrap gap-3">
                   <a
@@ -135,7 +135,7 @@ function Demo() {
                     transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
                     className="absolute left-[0%] top-[16%] w-[72%]"
                   >
-                    <LaptopFrame src={website.url} alt="AutoStore24 website" fit="cover" />
+                    <LaptopFrame src={website.url} alt="OTT24x7 website" fit="cover" />
                   </motion.div>
 
                   <motion.div
@@ -213,7 +213,7 @@ function Demo() {
           <Reveal delay={0.1}>
             <div data-testid="mockup-demo-storefront" className="mt-10 relative rounded-3xl glass p-4 sm:p-8 shadow-3d">
               <div aria-hidden className="absolute inset-0 -z-10 bg-mesh opacity-40 rounded-3xl" />
-              <BrowserFrame src={website.url} alt="AutoStore24 storefront" label="panel.ott24x7.com" fit="cover" />
+              <BrowserFrame src={website.url} alt="OTT24x7 storefront" label="panel.ott24x7.com" fit="cover" />
             </div>
           </Reveal>
         </section>

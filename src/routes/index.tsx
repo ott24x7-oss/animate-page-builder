@@ -16,9 +16,9 @@ import adminBlog from "@/assets/admin-blog.png.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "AutoStore24 — Telegram Store Bot + Website, full source code" },
+      { title: "OTT24x7 — Telegram Store Bot + Website, full source code" },
       { name: "description", content: "Buy the white-label Telegram Store Bot, Mini App and website with full source code. UPI + USDT auto-verify, instant delivery, admin panel. One-time ₹4,999." },
-      { property: "og:title", content: "AutoStore24 — Telegram Store Bot + Website, full source code" },
+      { property: "og:title", content: "OTT24x7 — Telegram Store Bot + Website, full source code" },
       { property: "og:description", content: "Buy the white-label Telegram Store Bot, Mini App and website with full source code. UPI + USDT auto-verify, instant delivery, admin panel. One-time ₹4,999." },
     ],
   }),
@@ -582,8 +582,8 @@ function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-8 md:grid-cols-4 text-sm">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2.5">
-            <div className="h-9 w-9 rounded-xl bg-ember shadow-ember flex items-center justify-center font-display font-bold text-primary-foreground">A</div>
-            <div className="font-display font-semibold text-lg">Auto<span className="text-ember">Store24</span></div>
+            <div className="h-9 w-9 rounded-xl bg-ember shadow-ember flex items-center justify-center font-display font-bold text-primary-foreground">O</div>
+            <div className="font-display font-semibold text-lg">OTT<span className="text-ember">24x7</span></div>
           </div>
           <p className="mt-4 max-w-sm text-muted-foreground">
             White-label Telegram Store Bot, Mini App and website with full source code. Sold on ott24x7.com.
@@ -608,7 +608,7 @@ function Footer() {
         </div>
       </div>
       <div className="mt-10 border-t border-white/5 pt-6 text-center text-xs text-muted-foreground font-mono">
-        © {new Date().getFullYear()} AutoStore24. All rights reserved.
+        © {new Date().getFullYear()} OTT24x7. All rights reserved.
       </div>
     </footer>
   );

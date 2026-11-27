@@ -4,9 +4,9 @@ import { Nav } from "@/components/site/Nav";
 export const Route = createFileRoute("/blog")({
   head: () => ({
     meta: [
-      { title: "Blog — AutoStore24" },
+      { title: "Blog — OTT24x7" },
       { name: "description", content: "Playbooks and updates on Telegram commerce, automated delivery and digital product businesses." },
-      { property: "og:title", content: "Blog — AutoStore24" },
+      { property: "og:title", content: "Blog — OTT24x7" },
       { property: "og:description", content: "Playbooks on Telegram commerce and automated delivery." },
     ],
   }),

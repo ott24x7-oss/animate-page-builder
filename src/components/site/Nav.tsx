@@ -37,12 +37,12 @@ export function Nav() {
           <Link to="/" className="flex items-center gap-2.5 group">
             <div className="relative">
               <div className="h-9 w-9 rounded-xl bg-ember shadow-ember flex items-center justify-center font-display font-bold text-primary-foreground text-lg transition-transform group-hover:scale-110 group-hover:-rotate-6">
-                A
+                O
               </div>
               <div className="absolute inset-0 rounded-xl bg-ember opacity-40 blur-xl animate-pulse-glow -z-10" />
             </div>
             <div className="font-display font-semibold text-lg tracking-tight">
-              Auto<span className="text-ember">Store24</span>
+              OTT<span className="text-ember">24x7</span>
             </div>
           </Link>
 
